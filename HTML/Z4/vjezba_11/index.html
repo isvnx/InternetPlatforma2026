@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Internetska platforma vjezba 11</title>
+		<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+		<meta name="description" content="vjezba_11">
+		<meta name="keywords" content="vjezba_1„1">
+		<meta name="author" content="Ivan Siprak">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet">
+    </head>
+ <body>
+  <main class="container-fluid py-5 px-4">
+    <ul class="fs-4 mb-2">
+      <li id="naslov">Menadžment održivog razvoja turizma</li>
+    </ul>
+
+    <form class="col-12 col-sm-5 col-md-4 col-lg-3 offset-sm-3 small" action="user.php" method="post" aria-labelledby="naslov">
+      <div class="mb-2">
+        <label class="form-label fw-bold mb-1" for="firstname">Ime:</label>
+        <input class="form-control form-control-sm" type="text" id="firstname"
+               name="firstname" required>
+      </div>
+      <div class="mb-2">
+        <label class="form-label fw-bold mb-1" for="lastname">Prezime:</label>
+        <input class="form-control form-control-sm" type="text" id="lastname"
+               name="lastname" required>
+      </div>
+      <div class="mb-2">
+        <label class="form-label fw-bold mb-1" for="email">E-mail:</label>
+        <input class="form-control form-control-sm" type="email" id="email"
+               name="email" required>
+      </div>
+
+      <fieldset class="mt-4 mb-2" aria-label="Spol">
+        <div class="form-check">
+          <input class="form-check-input" type="radio" name="gender" id="male" value="Male">
+          <label class="form-check-label" for="male">Muško</label>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="radio" name="gender" id="female" value="Female">
+          <label class="form-check-label" for="female">Žensko</label>
+        </div>
+      </fieldset>
+
+      <div class="d-flex gap-1">
+        <button type="submit" class="btn btn-sm btn-light border">Pošalji</button>
+        <button type="reset" class="btn btn-sm btn-light border">Poništi</button>
+      </div>
+    </form>
+  </main>
+</body>
+</html>
