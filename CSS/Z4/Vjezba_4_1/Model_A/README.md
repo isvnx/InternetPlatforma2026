@@ -4,7 +4,7 @@ Studentski AI web projekt iz kolegija **Internetska platforma** na diplomskom st
 
 Projekt je izrađen uz pomoć umjetne inteligencije (ChatGPT/Codex), kroz tri uzastopna zadatka. Model A predstavlja jednu izvedbu tih uputa.
 
-**Autor:** IME_PREZIME_STUDENTA
+**Autor:** Ivan Šiprak
 
 ## Pokretanje projekta
 

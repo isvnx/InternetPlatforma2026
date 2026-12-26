@@ -4,7 +4,7 @@ Neslužbeni studentski web-projekt izrađen u okviru kolegija **Internetska plat
 
 Projekt je razvijen u tri faze uz pomoć umjetne inteligencije (AI). Izvorni promptovi dokumentirani su na kraju ovog dokumenta.
 
-**Autor:** IME_PREZIME_STUDENTA
+**Autor:** Ivan Šiprak
 
 ## Struktura projekta
 
