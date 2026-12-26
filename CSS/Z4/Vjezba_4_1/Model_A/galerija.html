@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Ivan Šiprak">
+    <title>LEGO Harry Potter Collection – Galerija</title>
+    <link rel="icon" href="slike/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="slike/favicon.png" type="image/png" sizes="32x32">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <img src="slike/banner.webp"
+             alt="LEGO Harry Potter Collection – čarobnjačke pustolovine Harryja, Hermione i Rona"
+             width="1667" height="821">
+
+        <nav aria-label="Glavna navigacija">
+            <ul>
+                <li><a href="index.html">Početna</a></li>
+                <li><a href="index.html#o-igri">O igri</a></li>
+                <li><a href="galerija.html" aria-current="page">Galerija</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="gallery-page">
+        <h1>Galerija</h1>
+        <p>Pogledaj prizore iz kolekcije LEGO Harry Potter.
+            Odaberi sliku za prikaz u izvornoj veličini.</p>
+
+        <section id="prizori">
+            <h2>Prizori iz igre</h2>
+
+            <div class="gallery-grid">
+                <figure>
+                    <a href="slike/prizor-1.webp" aria-label="Otvori sliku dvoboja u izvornom prikazu">
+                        <img src="slike/prizor-1.webp"
+                             alt="Harry i Voldemort razmjenjuju crvene i zelene čarolije među kamenim ruševinama"
+                             width="1200" height="678" loading="lazy">
+                    </a>
+                    <figcaption>Čarobnjački dvoboj Harryja i Voldemorta među ruševinama.</figcaption>
+                </figure>
+
+                <figure>
+                    <a href="slike/prizor-2.webp" aria-label="Otvori sliku baziliska u izvornom prikazu">
+                        <img src="slike/prizor-2.webp"
+                             alt="Veliki zeleni LEGO bazilisk otvorenih ralja u mračnoj kamenoj prostoriji"
+                             width="1200" height="678" loading="lazy">
+                    </a>
+                    <figcaption>Susret s baziliskom u mračnim podzemnim prostorijama.</figcaption>
+                </figure>
+
+                <figure>
+                    <a href="slike/prizor-3.webp" aria-label="Otvori sliku neobične kuće u izvornom prikazu">
+                        <img src="slike/prizor-3.webp"
+                             alt="Visoka neobična kuća okružena LEGO biljkama i šarenim zmajevima pod oblačnim nebom"
+                             width="1200" height="678" loading="lazy">
+                    </a>
+                    <figcaption>Neobična kuća s vrtom i šarenim letećim zmajevima.</figcaption>
+                </figure>
+
+                <figure>
+                    <a href="slike/prizor-4.webp" aria-label="Otvori sliku leta na metlama u izvornom prikazu">
+                        <img src="slike/prizor-4.webp"
+                             alt="Dva LEGO igrača u crvenoj i zelenoj odjeći lete na metlama pokraj tribina"
+                             width="1200" height="678" loading="lazy">
+                    </a>
+                    <figcaption>Let na metlama tijekom čarobnjačke sportske pustolovine.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section id="usporedba">
+            <h2>Usporedba igara</h2>
+
+            <div class="table-container">
+                <table>
+                    <caption>Pregled dviju igara iz kolekcije LEGO Harry Potter</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Naziv igre</th>
+                            <th scope="col">Obuhvaćene godine</th>
+                            <th scope="col">Kratak opis</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">LEGO Harry Potter: Years 1–4</th>
+                            <td>1–4</td>
+                            <td>Prve četiri godine u Hogwartsu, učenje čarolija i istraživanje čarobnjačkog svijeta.</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">LEGO Harry Potter: Years 5–7</th>
+                            <td>5–7</td>
+                            <td>Završne tri godine Harryjeve priče, nove pustolovine i sukob s Voldemortom.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Izradio: Ivan Šiprak.</p>
+        <p>Pri izradi web-stranice korištena je pomoć umjetne inteligencije.</p>
+        <p>Izvori slika:</p>
+        <ul>
+            <li>Banner – [naknadno unijeti izvor slike].</li>
+            <li>Naslovnica igre – [naknadno unijeti izvor slike].</li>
+            <li>Favicon (SVG i PNG) – [naknadno unijeti izvor].</li>
+            <li>Snimke igre – <a href="https://warnerbrosgames.com/game/LEGO-harry-potter-collection">WB Games</a> (prema referentnom materijalu).</li>
+        </ul>
+        <p>Ovo je neslužbeni studentski projekt namijenjen vježbi HTML-a i CSS-a.</p>
+    </footer>
+</body>
+</html>

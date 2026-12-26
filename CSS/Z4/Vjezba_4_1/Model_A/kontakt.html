@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Ivan Šiprak">
+    <title>LEGO Harry Potter Collection – Kontakt</title>
+    <link rel="icon" href="slike/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="slike/favicon.png" type="image/png" sizes="32x32">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <img src="slike/banner.webp"
+             alt="LEGO Harry Potter Collection – čarobnjačke pustolovine Harryja, Hermione i Rona"
+             width="1667" height="821">
+
+        <nav aria-label="Glavna navigacija">
+            <ul>
+                <li><a href="index.html">Početna</a></li>
+                <li><a href="index.html#o-igri">O igri</a></li>
+                <li><a href="galerija.html">Galerija</a></li>
+                <li><a href="kontakt.html" aria-current="page">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="contact-page">
+        <h1>Kontakt</h1>
+        <p>Isprobaj kontaktni obrazac i predloži temu povezanu s kolekcijom
+            LEGO Harry Potter.</p>
+
+        <section class="contact-section">
+            <h2>Kontaktni obrazac</h2>
+
+            <div class="form-notice" id="napomena">
+                <p><strong>Demonstracijski obrazac.</strong> Podaci se ne šalju kao
+                    poruka niti se spremaju u bazu podataka. Za vježbu koristi
+                    izmišljene podatke.</p>
+                <p>Sva polja su obavezna.</p>
+            </div>
+
+            <form action="hvala.html" method="get" autocomplete="off"
+                  aria-describedby="napomena">
+                <div class="form-field">
+                    <label for="ime">Ime i prezime</label>
+                    <input type="text" id="ime" required>
+                </div>
+
+                <div class="form-field">
+                    <label for="email">E-mail adresa</label>
+                    <input type="email" id="email" required>
+                </div>
+
+                <div class="form-field">
+                    <label for="predmet">Predmet poruke</label>
+                    <input type="text" id="predmet" required>
+                </div>
+
+                <div class="form-field">
+                    <label for="poruka">Sadržaj poruke</label>
+                    <textarea id="poruka" rows="6" required></textarea>
+                </div>
+
+                <button type="submit">Potvrdi unos</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Izradio: Ivan Šiprak.</p>
+        <p>Pri izradi web-stranice korištena je pomoć umjetne inteligencije.</p>
+        <p>Izvori slika:</p>
+        <ul>
+            <li>Banner – [naknadno unijeti izvor slike].</li>
+            <li>Naslovnica igre – [naknadno unijeti izvor slike].</li>
+            <li>Favicon (SVG i PNG) – [naknadno unijeti izvor].</li>
+        </ul>
+        <p>Ovo je neslužbeni studentski projekt namijenjen vježbi HTML-a i CSS-a.</p>
+    </footer>
+</body>
+</html>
