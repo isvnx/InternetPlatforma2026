@@ -1,0 +1,11 @@
+/* Font naslova proizvoda */
+h1 {
+  font-family: Superscripts-Oswald, Oswald, "Roboto Condensed",
+               Roboto, "Noto Sans TC", "Noto Sans SC",
+               "Noto Sans JP", "Noto Sans KR", Prompt, sans-serif;
+}
+
+/* Boja pozadine gumba Add To Cart */
+.g__button--contained--candy-blue {
+  background-color: rgb(109, 207, 246);
+}

@@ -1,0 +1,402 @@
+
+/* 1. Zajedničke CSS varijable */
+
+:root {
+  --boja-teksta: #333333;
+  --boja-pozadine: #f0f0f0;
+  --boja-kartice: #ffffff;
+  --boja-primarna: #0055a5;
+  --boja-naglasak: #ffcc00;
+  --boja-ruba: #cccccc;
+  --boja-upozorenje: #d62828;
+  --boja-uspjeh: #1a7f1a;
+  --boja-city: steelblue;
+  --boja-technic: orange;
+  --boja-friends: deeppink;
+  --boja-kontakt: #f3f9ff;
+  --boja-fokus: #eef6ff;
+  --boja-disabled: #eeeeee;
+  --boja-disabled-tekst: #666666;
+  --boja-primarna-hover: #003d78;
+  --radius: 8px;
+  --sjena: 0 2px 8px rgba(0, 0, 0, 0.1);
+  --sjena-hover: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* 2. Reset i tipografija */
+
+*, *::before, *::after { box-sizing: border-box; }
+* { margin: 0; padding: 0; }
+
+body {
+  font-family: "Roboto", Arial, sans-serif;
+  background-color: var(--boja-pozadine);
+  color: var(--boja-teksta);
+  line-height: 1.5;
+}
+
+h1, h2, h3 { font-family: "Lobster", Georgia, serif; font-weight: 400; }
+
+.section-title, .lego-gallery h2, .lego-contact h2 {
+  font-size: 22px;
+  color: var(--boja-primarna);
+  margin-bottom: 12px;
+}
+
+/* 3. Zajednički izgled stranica */
+
+.page { max-width: 1200px; margin: 0 auto; padding: 0 10px; }
+
+header, main, .lego-gallery, .lego-contact {
+  border: 1px solid var(--boja-ruba);
+  border-radius: var(--radius);
+  box-shadow: var(--sjena);
+}
+
+header, main { background-color: var(--boja-kartice); }
+header { margin: 10px 0 15px; padding: 8px; }
+main { margin-bottom: 15px; padding: 10px; }
+main p { margin-bottom: 10px; }
+
+.banner img {
+  width: 100%;
+  display: block;
+  border-radius: var(--radius);
+  border-bottom: 3px solid var(--boja-naglasak);
+}
+
+footer { text-align: center; font-size: 12px; padding: 15px; }
+
+/* 4. Navigacija – Mobile First */
+
+.main-nav {
+  margin-top: 10px;
+  background-color: var(--boja-teksta);
+  border-radius: var(--radius);
+  position: relative;
+  overflow: hidden;
+}
+
+.main-nav::before {
+  content: "☰ Meni";
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.main-nav ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  max-height: 0;
+  overflow: hidden;
+  gap: 6px;
+}
+
+.main-nav:is(:hover, :focus-within) ul {
+  max-height: none;
+  padding: 8px;
+}
+
+.main-nav a {
+  display: block;
+  padding: 8px 12px;
+  background-color: #444444;
+  color: white;
+  font-weight: 500;
+  text-decoration: none;
+  border-radius: 999px;
+  border: 1px solid #666666;
+  font-size: 14px;
+  text-align: center;
+}
+
+.main-nav a:visited { color: #dddddd; }
+.main-nav a[href="gallery.html"] { background-color: var(--boja-primarna); }
+.main-nav a[target="_blank"] { background-color: var(--boja-naglasak); color: var(--boja-teksta); }
+.main-nav a[target="_blank"]::after { content: " ↗"; }
+.main-nav a:hover { background-color: var(--boja-primarna-hover); color: white; }
+.main-nav a:focus { outline: 2px solid var(--boja-naglasak); outline-offset: -3px; }
+.main-nav a:active { transform: scale(0.97); }
+
+/* 5. Početna stranica */
+
+.section {
+  margin-bottom: 20px;
+  padding: 10px;
+  border-bottom: 1px solid var(--boja-ruba);
+}
+
+.section-title { border-bottom: 2px solid var(--boja-naglasak); padding-bottom: 5px; }
+
+.section-header {
+  background-color: var(--boja-pozadine);
+  border-left: 4px solid var(--boja-naglasak);
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: var(--radius);
+}
+
+.section-header h1 {
+  font-size: 28px;
+  color: var(--boja-primarna);
+  margin-bottom: 10px;
+  border-bottom: 1px solid var(--boja-ruba);
+  padding-bottom: 5px;
+}
+
+.section-subtitle { font-size: 16px; font-style: italic; }
+.uvod { font-style: italic; font-weight: 500; }
+.vazno { color: var(--boja-uspjeh); font-weight: 700; }
+.napomena { color: var(--boja-upozorenje); font-size: 14px; }
+
+#osnovan, .image-box {
+  background-color: var(--boja-pozadine);
+  border: 1px solid var(--boja-ruba);
+  border-radius: var(--radius);
+}
+
+#osnovan {
+  border-left: 4px solid var(--boja-primarna);
+  padding: 12px;
+  margin-bottom: 15px;
+  box-shadow: var(--sjena);
+}
+
+.lego-link {
+  display: inline-block;
+  max-width: 100%;
+  padding: 10px 15px;
+  margin: 10px 0;
+  border: 1px solid var(--boja-primarna);
+  border-radius: 999px;
+  background-color: var(--boja-primarna);
+  color: white;
+  text-decoration: none;
+  text-align: center;
+  font-weight: 500;
+}
+
+.lego-link:hover { background-color: var(--boja-naglasak); color: var(--boja-teksta); }
+
+.lego-link:focus, .lego-form .btn-send:focus {
+  outline: 2px solid var(--boja-primarna);
+  outline-offset: 2px;
+}
+
+.image-box { padding: 10px; margin: 15px 0; text-align: center; }
+
+.lego-slika {
+  width: 100%;
+  max-width: 400px;
+  border: 1px solid var(--boja-ruba);
+  border-radius: var(--radius);
+  padding: 5px;
+  box-shadow: var(--sjena);
+}
+
+.image-caption { font-size: 14px; font-style: italic; margin-top: 10px; }
+.lista-tema { list-style-type: square; margin: 0 0 15px 20px; }
+.lista-tema li { margin-bottom: 5px; }
+
+/* 6. Responzivna tablica */
+
+.schedule-section { overflow-x: auto; }
+
+.raspored {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  margin-top: 15px;
+}
+
+.raspored caption { margin-bottom: 8px; font-weight: 700; }
+
+.raspored :is(th, td) {
+  border: 1px solid var(--boja-ruba);
+  padding: 6px;
+  text-align: center;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.raspored th { background-color: var(--boja-naglasak); }
+.raspored tbody tr:nth-child(even) { background-color: var(--boja-pozadine); }
+.raspored tbody tr:hover { background-color: var(--boja-fokus); }
+
+/* 7. Galerija – Mobile First */
+
+.lego-gallery, .lego-contact { max-width: 1000px; margin: 1rem auto; }
+.lego-gallery { padding: 12px; background-color: var(--boja-pozadine); }
+.lego-gallery p, .lego-contact > p { margin-bottom: 1.5rem; }
+
+.lego-gallery-grid { display: flex; flex-direction: column; gap: 1rem; }
+
+.gallery-item {
+  background-color: var(--boja-kartice);
+  border: 4px solid var(--boja-ruba);
+  border-radius: var(--radius);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+}
+
+.gallery-item img { width: 100%; display: block; aspect-ratio: 1 / 1; object-fit: contain; }
+.gallery-item figcaption { padding: 0.75rem; font-size: 14px; text-align: center; font-weight: 500; }
+
+.gallery-item[data-set="city"] { border-color: var(--boja-city); }
+.gallery-item[data-set="technic"] { border-color: var(--boja-technic); }
+.gallery-item[data-set="friends"] { border-color: var(--boja-friends); }
+
+.gallery-item:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--sjena-hover);
+  border-color: var(--boja-primarna);
+}
+
+/* 8. Kontakt – Mobile First */
+
+.lego-contact {
+  padding: 15px;
+  background-color: var(--boja-kontakt);
+  border-left: 4px solid var(--boja-primarna);
+}
+
+.lego-form { max-width: 580px; margin: 0 auto; }
+.lego-form .form-row { min-width: 0; margin-bottom: 1rem; }
+.lego-form .form-row > label { display: block; margin-bottom: 0.3rem; font-weight: 700; }
+
+.lego-form input[type="text"],
+.lego-form input[type="email"],
+.lego-form select,
+.lego-form textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid var(--boja-ruba);
+  border-radius: var(--radius);
+  font: inherit;
+}
+
+.lego-form :is(input, select, textarea):enabled {
+  background-color: var(--boja-kartice);
+}
+
+.lego-form :is(input, select, textarea):focus {
+  border-color: var(--boja-primarna);
+  background-color: var(--boja-fokus);
+  outline: 2px solid var(--boja-primarna);
+  outline-offset: 2px;
+  box-shadow: 0 0 5px rgba(0, 85, 165, 0.2);
+}
+
+.lego-form textarea { resize: vertical; }
+.lego-form .option { display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.3rem; }
+
+.lego-form :is(input[type="checkbox"], input[type="radio"]) {
+  accent-color: var(--boja-primarna);
+}
+
+.lego-form :is(input[type="checkbox"], input[type="radio"]):checked + label {
+  font-weight: 700;
+  color: var(--boja-uspjeh);
+}
+
+.lego-form input:disabled {
+  background-color: var(--boja-disabled);
+  color: var(--boja-disabled-tekst);
+  cursor: not-allowed;
+}
+
+.lego-form .btn-send {
+  display: block;
+  width: 100%;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 999px;
+  background-color: var(--boja-primarna);
+  color: white;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.lego-form .btn-send:hover { background-color: var(--boja-primarna-hover); }
+
+/* 9. Tablet – 768px */
+
+@media (min-width: 768px) {
+  .page { padding: 0 15px; }
+  header { padding: 12px; }
+  main, .lego-gallery, .lego-contact { padding: 20px; }
+  .section { padding: 15px; }
+  .section-header h1 { font-size: 32px; }
+  .section-title { font-size: 24px; }
+
+  .main-nav::before { display: none; }
+
+  .main-nav ul, .main-nav:is(:hover, :focus-within) ul {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    max-height: none;
+    overflow: visible;
+    padding: 8px;
+  }
+
+  .raspored :is(th, td) { padding: 10px; font-size: 14px; }
+
+  .lego-gallery-grid, .lego-form {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+  }
+
+  .lego-form .form-row { margin-bottom: 0; }
+  .lego-form .form-row:nth-child(n+3) { grid-column: 1 / -1; }
+  .lego-form .btn-send { display: inline-block; width: auto; }
+}
+
+/* 10. Desktop – 1024px */
+
+@media (min-width: 1024px) {
+  .page { padding: 0 20px; }
+  header { padding: 15px; }
+  main, .lego-gallery, .lego-contact { padding: 25px; }
+  .section, .section-header { padding: 20px; }
+  .section-header h1 { font-size: 36px; }
+  .section-title, .lego-gallery h2, .lego-contact h2 { font-size: 26px; }
+  .main-nav a { padding: 10px 15px; }
+
+  .lego-gallery-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+  .lego-contact {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    grid-template-rows: auto 1fr;
+    column-gap: 2rem;
+    align-items: start;
+  }
+
+  .lego-contact h2 { grid-column: 1; grid-row: 1; }
+  .lego-contact > p { grid-column: 1; grid-row: 2; }
+
+  .lego-contact .lego-form {
+    grid-column: 2;
+    grid-row: 1 / 3;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+  }
+}
+
+/* Dodatak – pristupačnost animacija */
+
+@media (prefers-reduced-motion: reduce) {
+  .gallery-item { transition: none; }
+  .gallery-item:hover, .main-nav a:active { transform: none; }
+}

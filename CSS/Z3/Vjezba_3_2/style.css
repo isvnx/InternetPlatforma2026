@@ -1,0 +1,476 @@
+/* 1. Zajednička paleta boja */
+
+:root {
+  --boja-teksta: #333333;
+  --boja-pozadine: #f0f0f0;
+  --boja-kartice: #ffffff;
+  --boja-primarna: #0055a5;
+  --boja-naglasak: #ffcc00;
+  --boja-ruba: #cccccc;
+  --boja-upozorenje: #d62828;
+  --boja-uspjeh: #1a7f1a;
+
+  /* Boje kategorija LEGO setova */
+  --boja-city: steelblue;
+  --boja-technic: orange;
+  --boja-friends: deeppink;
+
+  /* Boje kontaktnog obrasca */
+  --boja-kontakt: #f3f9ff;
+  --boja-fokus: #eef6ff;
+  --boja-disabled: #eeeeee;
+  --boja-disabled-tekst: #666666;
+  --boja-primarna-hover: #003d78;
+}
+
+/* 2. Reset */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 3. Osnovni izgled i fontovi */
+
+body {
+  font-family: "Roboto", Arial, sans-serif;
+  background-color: var(--boja-pozadine);
+  color: var(--boja-teksta);
+  line-height: 1.5;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Lobster", Georgia, serif;
+  font-weight: 400;
+}
+
+/* 4. Spremnik cijele stranice */
+
+.page {
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 0 15px;
+}
+
+/* 5. Zaglavlje i banner */
+
+header {
+  background-color: var(--boja-kartice);
+  border: 1px solid var(--boja-ruba);
+  padding: 10px;
+  margin-bottom: 20px;
+}
+
+.banner img {
+  width: 100%;
+  display: block;
+  border-bottom: 3px solid var(--boja-naglasak);
+}
+
+/* 6. Navigacija */
+
+.main-nav {
+  background-color: var(--boja-teksta);
+  padding: 8px;
+  margin-top: 10px;
+}
+
+.main-nav ul {
+  list-style-type: none;
+  text-align: center;
+}
+
+.main-nav li {
+  display: inline-block;
+  margin: 4px;
+}
+
+.main-nav a {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  text-decoration: none;
+  color: white;
+  background-color: var(--boja-teksta);
+  border: 1px solid white;
+  font-size: 14px;
+}
+
+.main-nav a:hover {
+  background-color: var(--boja-primarna);
+}
+
+.main-nav a:focus {
+  outline: 2px solid var(--boja-naglasak);
+}
+
+.main-nav a:active {
+  transform: scale(0.97);
+}
+
+/* 7. Glavni sadržaj */
+
+main {
+  background-color: var(--boja-kartice);
+  border: 1px solid var(--boja-ruba);
+  padding: 20px;
+}
+
+main p {
+  margin-bottom: 10px;
+}
+
+/* 8. Zajednički izgled sadržajnih cjelina */
+
+.section {
+  margin-bottom: 25px;
+  padding: 15px;
+  border-bottom: 1px solid var(--boja-ruba);
+}
+
+.section-title {
+  font-size: 24px;
+  color: var(--boja-primarna);
+  margin-bottom: 12px;
+}
+
+/* 9. Zaglavlje uvodne cjeline */
+
+.section-header {
+  background-color: var(--boja-pozadine);
+  border-bottom: 3px solid var(--boja-naglasak);
+  padding: 20px;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.section-header h1 {
+  font-size: 36px;
+  color: var(--boja-primarna);
+}
+
+.section-subtitle {
+  font-size: 16px;
+  font-style: italic;
+}
+
+/* 10. Uvodni tekst */
+
+.uvod {
+  font-style: italic;
+  font-weight: 500;
+}
+
+/* 11. Kartica s informacijom o osnivanju */
+
+#osnovan {
+  background-color: var(--boja-pozadine);
+  border: 1px solid var(--boja-ruba);
+  border-left: 4px solid var(--boja-primarna);
+  border-radius: 6px;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+/* 12. Naglašeni tekst */
+
+.vazno {
+  color: var(--boja-uspjeh);
+  font-weight: 700;
+}
+
+/* 13. LEGO poveznica */
+
+.lego-link {
+  display: inline-block;
+  padding: 10px 15px;
+  margin: 10px 0;
+  border: 1px solid var(--boja-primarna);
+  border-radius: 4px;
+  background-color: var(--boja-primarna);
+  color: white;
+  text-decoration: none;
+}
+
+.lego-link:hover {
+  background-color: var(--boja-naglasak);
+  color: var(--boja-teksta);
+}
+
+/* 14. Spremnik slike */
+
+.image-box {
+  background-color: var(--boja-pozadine);
+  border: 1px solid var(--boja-ruba);
+  border-radius: 6px;
+  padding: 15px;
+  margin: 15px 0;
+  text-align: center;
+}
+
+.lego-slika {
+  width: 300px;
+  max-width: 100%;
+  border: 1px solid var(--boja-ruba);
+  border-radius: 4px;
+}
+
+.image-caption {
+  font-size: 14px;
+  font-style: italic;
+  margin-top: 10px;
+}
+
+/* 15. Lista LEGO tema */
+
+.lista-tema {
+  list-style-type: square;
+  margin-left: 20px;
+  margin-bottom: 15px;
+}
+
+.lista-tema li {
+  margin-bottom: 5px;
+}
+
+.napomena {
+  color: var(--boja-upozorenje);
+  font-size: 14px;
+}
+
+/* 16. Tablica */
+
+.raspored {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.raspored caption {
+  margin-bottom: 8px;
+  font-weight: 700;
+}
+
+.raspored th,
+.raspored td {
+  border: 1px solid var(--boja-ruba);
+  padding: 10px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.raspored th {
+  background-color: var(--boja-naglasak);
+}
+
+.raspored tbody tr:hover {
+  background-color: var(--boja-pozadine);
+}
+
+/* 17. Podnožje */
+
+footer {
+  text-align: center;
+  font-size: 12px;
+  padding: 15px;
+  color: var(--boja-teksta);
+}
+
+/* ============================
+   GALERIJA SLIKA – VJEŽBA 18
+   ============================ */
+
+/* 1. Kontejner galerije */
+.lego-gallery {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 25px;
+    background-color: var(--boja-pozadine);
+    border: 1px solid var(--boja-ruba);
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Naslov galerije */
+.lego-gallery h2 {
+    font-size: 24px;
+    color: var(--boja-primarna);
+    margin-bottom: 12px;
+}
+
+/* Opis galerije */
+.lego-gallery p {
+    margin-bottom: 1.5rem;
+}
+
+/* 2. GRID raspored */
+.lego-gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+}
+
+/* 3. Svaki LEGO set kao kartica */
+.gallery-item {
+    background-color: var(--boja-kartice);
+    border: 4px solid var(--boja-ruba);
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    transition: transform 0.3s,
+                box-shadow 0.3s,
+                border-color 0.3s;
+}
+
+/* Slika unutar kartice */
+.gallery-item img {
+    width: 100%;
+    display: block;
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+}
+
+/* Tekst ispod slike */
+.gallery-item figcaption {
+    padding: 0.75rem;
+    font-size: 14px;
+    text-align: center;
+    font-weight: 500;
+}
+
+/* 4. Atributni selektori */
+.gallery-item[data-set="city"] {
+    border-color: var(--boja-city);
+}
+
+.gallery-item[data-set="technic"] {
+    border-color: var(--boja-technic);
+}
+
+.gallery-item[data-set="friends"] {
+    border-color: var(--boja-friends);
+}
+
+/* 5. Hover efekt */
+.gallery-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    border-color: var(--boja-primarna);
+}
+
+/* =========================
+   KONTAKT
+   ========================= */
+
+/* Osnovni izgled kontaktne kartice */
+.lego-contact {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 25px;
+    background-color: var(--boja-kontakt);
+    border: 1px solid var(--boja-ruba);
+    border-radius: 6px;
+}
+
+/* Naslov kontaktne sekcije */
+.lego-contact h2 {
+    font-size: 24px;
+    color: var(--boja-primarna);
+    margin-bottom: 12px;
+}
+
+/* Centriranje forme */
+.lego-form {
+    max-width: 580px;
+    margin: 20px auto;
+}
+
+/* Razmak između redaka */
+.lego-form .form-row {
+    margin-bottom: 1rem;
+}
+
+/* Izgled oznaka polja */
+.lego-form .form-row > label {
+    display: block;
+    margin-bottom: 0.3rem;
+    font-weight: 700;
+}
+
+/* Osnovni izgled polja u formi */
+.lego-form input[type="text"],
+.lego-form input[type="email"],
+.lego-form select,
+.lego-form textarea {
+    width: 100%;
+    padding: 0.6rem 0.75rem;
+    border: 1px solid var(--boja-ruba);
+    border-radius: 4px;
+    font: inherit;
+}
+
+/* Omogućena polja (:enabled) */
+.lego-form input:enabled,
+.lego-form select:enabled,
+.lego-form textarea:enabled {
+    background-color: var(--boja-kartice);
+}
+
+/* Fokusirano polje (:focus) */
+.lego-form input:focus,
+.lego-form select:focus,
+.lego-form textarea:focus {
+    border-color: var(--boja-primarna);
+    background-color: var(--boja-fokus);
+    outline: 2px solid var(--boja-primarna);
+    outline-offset: 2px;
+}
+
+/* Raspored checkbox i radio opcija */
+.lego-form .option {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.3rem;
+}
+
+/* Označeni checkbox / radio */
+.lego-form input[type="checkbox"]:checked + label,
+.lego-form input[type="radio"]:checked + label {
+    font-weight: 700;
+    color: var(--boja-uspjeh);
+}
+
+/* Onemogućeno polje (:disabled) */
+.lego-form input:disabled {
+    background-color: var(--boja-disabled);
+    color: var(--boja-disabled-tekst);
+    cursor: not-allowed;
+}
+
+/* Gumb za slanje */
+.lego-form .btn-send {
+    display: inline-block;
+    padding: 0.6rem 1.5rem;
+    border: none;
+    border-radius: 4px;
+    background-color: var(--boja-primarna);
+    color: white;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+/* Gumb na :hover */
+.lego-form .btn-send:hover {
+    background-color: var(--boja-primarna-hover);
+}
+
+/* Fokus na gumbu */
+.lego-form .btn-send:focus {
+    outline: 2px solid var(--boja-primarna);
+    outline-offset: 2px;
+}
