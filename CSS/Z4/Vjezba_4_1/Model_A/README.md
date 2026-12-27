@@ -2,7 +2,7 @@
 
 Studentski AI web projekt iz kolegija **Internetska platforma** na diplomskom studiju. Tema projekta je LEGO Harry Potter Collection, a cilj je vježba semantičkog HTML-a, oblikovanja pomoću CSS-a, responzivnog web-dizajna i pristupačnosti.
 
-Projekt je izrađen uz pomoć umjetne inteligencije (ChatGPT/Codex), kroz tri uzastopna zadatka. Model A predstavlja jednu izvedbu tih uputa.
+Projekt je izrađen uz pomoć umjetne inteligencije (ChatGPT/Codex), kroz tri uzastopna zadatka. Izvorni promptovi dokumentirani su na kraju ovog dokumenta.
 
 **Autor:** Ivan Šiprak
 

@@ -2,7 +2,8 @@
 
 Neslužbeni studentski web-projekt izrađen u okviru kolegija **Internetska platforma**. Cilj projekta je primjena semantičkog HTML5, CSS3, responzivnog oblikovanja i pristupačnog demonstracijskog obrasca.
 
-Projekt je razvijen u tri faze uz pomoć umjetne inteligencije (AI). Izvorni promptovi dokumentirani su na kraju ovog dokumenta.
+Projekt je izrađen uz pomoć umjetne inteligencije (ChatGPT/Codex), kroz tri uzastopna zadatka. Izvorni promptovi dokumentirani su na kraju ovog dokumenta.
+Promptovi za Modela B izrađeni su prethodnim detaljnim analizama referentne web stranice ovog zadatka s ciljem testiranja detalja izvedbe.
 
 **Autor:** Ivan Šiprak
 
@@ -191,10 +192,6 @@ lego-harry-potter/
     ├── prizor-3.webp
     └── prizor-4.webp
 ```
-
-Postojeće slikovne datoteke nalaze se u direktoriju:
-
-`/Users/ivansiprak/Documents/ChatGPT/UcenjeDiplomski/Internetska platforma/WebSiteCode/slike`
 
 Kopiraj navedene slike u poddirektorij `slike` novog projekta. Nemoj mijenjati izvorne datoteke, njihove nazive, formate ili sadržaj.
 
